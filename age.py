@@ -1,4 +1,5 @@
 import datetime
+import os
 
 
 def anniversary(birthday, year):
@@ -16,7 +17,15 @@ try:
 except ValueError:
     raise SystemExit("please use the format YYYY-MM-DD, e.g. 1999-05-14")
 
-today = datetime.date.today()
+# Set AGE_TODAY=2026-12-12 in the environment to pin "today" (useful for testing).
+today_pinned = os.environ.get("AGE_TODAY")
+if today_pinned:
+    try:
+        today = datetime.datetime.strptime(today_pinned, "%Y-%m-%d").date()
+    except ValueError:
+        raise SystemExit("AGE_TODAY must be in the format YYYY-MM-DD")
+else:
+    today = datetime.date.today()
 
 years_old = today.year - birthday.year
 this_year_bday = anniversary(birthday, today.year)
