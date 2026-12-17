@@ -21,3 +21,8 @@ This is my personal python playground. I will make many little Projects here and
 | `todo.py` | tiny todo list, saved in `todos.json` | `python3 todo.py` |
 | `temp.py` | temperature converter (c/f/k) | `python3 temp.py 100 c f` |
 | `prime.py` | prime checker + sieve | `python3 prime.py --below 50` |
+| `dice.py` | roll one or more dice | `python3 dice.py -n 3 -s 20` |
+| `countdown.py` | countdown timer | `python3 countdown.py 10` |
+| `contact.py` | add, list, find, and remove contacts | `python3 contact.py` |
+| `bmi.py` | calculate BMI in metric or imperial units | `python3 bmi.py` |
+| `palindrome.py` | check whether text is a palindrome | `python3 palindrome.py "Never odd or even"` |
